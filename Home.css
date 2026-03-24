@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #eefed8;
+}
+
+header {
+    background-color: #c8e087;
+    color: black;
+    text-align: center;
+    padding: 1px;
+    font-size: 20px;
+}
+
+nav ul {
+    list-style: none;
+    background-color: #ddfcad;
+    padding: 5px;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 50px;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+nav ul li a:hover {
+    color: #4CAF50;
+}
+
+.welcome-box {
+    background-color: #fed18c;
+    color: black;
+    text-align: center;
+    padding: 1px;
+    margin: 10px 700px;
+    border-radius: 15px;
+}
+
+.welcome-text {
+    position: relative;
+    color: black;
+}
+
+.welcome-info {
+    position: absolute;
+    bottom: 250px;
+    left: 200px;
+    background-color: #fed99b;
+    width: 350px;
+    padding: 5px;
+}
+
+.welcome-info h2 {
+    font-size: 35px;
+}
+
+.welcome-info p {
+    font-size: 18px;
+}
